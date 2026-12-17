@@ -1,0 +1,18 @@
+:root {
+  color: #f3f6fa;
+  background: #111b30;
+  font: 1rem/1.6 system-ui, sans-serif;
+}
+
+body { margin: 0; }
+a { color: inherit; }
+.bulletin, .domain-account { max-width: 58rem; margin: auto; padding: 2rem 6vw; }
+.bulletin header, .bulletin nav { display: flex; gap: 1rem; flex-wrap: wrap; }
+.bulletin header { justify-content: space-between; border-bottom: 1px solid #52627e; padding-bottom: 1rem; }
+.bulletin section { margin-top: 4rem; }
+.bulletin h1 { font-size: clamp(2.4rem, 7vw, 5rem); line-height: 1; }
+.bulletin article { border-left: 4px solid #98e9cd; padding-left: 1.25rem; }
+.bulletin article p { white-space: pre-wrap; }
+.domain-account form, .domain-account label { display: grid; gap: .6rem; margin: 1.25rem 0; max-width: 34rem; }
+.domain-account :is(input, textarea, button) { padding: .7rem; font: inherit; }
+.domain-account button { justify-self: start; cursor: pointer; }
